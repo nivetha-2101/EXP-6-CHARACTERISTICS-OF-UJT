@@ -10,15 +10,17 @@ Due to the existing PN junction, there will be a voltage drop. If voltage is app
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
 
- <img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/26c73919-5b2d-4b77-9a2c-06a8c07b5f72" />
+<img width="787" height="186" alt="image" src="https://github.com/user-attachments/assets/0fb0c3ea-9331-42d7-9bee-966fad26dd91" />
+
 
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
- <img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/6312e9c4-950a-4568-ab37-4022223ff57e" />
- <img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/ccac08db-ba05-4113-8ac2-6d73bb6e8197" />
+ <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/3461e339-7d88-4cdc-85f3-5e857d9cb4de" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8f31fefb-67df-402f-9d60-b41a88d1de1b" />
+
 
 
 
